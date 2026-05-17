@@ -1,0 +1,2 @@
+image_id,class_id,x_center,y_center,width,height,confidence
+test.jpg,0,0.5,0.5,0.1,0.1,0.9
